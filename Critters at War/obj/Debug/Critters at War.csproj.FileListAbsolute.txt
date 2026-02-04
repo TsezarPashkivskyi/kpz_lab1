@@ -1,0 +1,23 @@
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\bin\Debug\Critters at War.exe.config
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\bin\Debug\Critters at War.exe
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\bin\Debug\Critters at War.pdb
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Critters at War.csproj.AssemblyReference.cache
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\MainWindow.g.cs
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Views\GameView.g.cs
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Views\MenuView.g.cs
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Views\RuleView.g.cs
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Views\SettingsView.g.cs
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\App.g.cs
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Critters at War_MarkupCompile.cache
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Critters at War_MarkupCompile.lref
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\MainWindow.baml
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Views\GameView.baml
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Views\MenuView.baml
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Views\RuleView.baml
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Views\SettingsView.baml
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Critters at War.g.resources
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Critters_at_War.Properties.Resources.resources
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Critters at War.csproj.GenerateResource.cache
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Critters at War.csproj.CoreCompileInputs.cache
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Critters at War.exe
+D:\Навчання\1 курс\Курсова робота\Critters at War (2)\Critters at War\Critters at War\obj\Debug\Critters at War.pdb

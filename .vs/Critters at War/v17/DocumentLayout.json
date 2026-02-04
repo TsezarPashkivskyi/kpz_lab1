@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|d:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\critters at war (2)\\critters at war\\critters at war\\models\\theatercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\models\\theatercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\critters at war\\views\\menuview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\views\\menuview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\critters at war\\resources\\images\\pages_3-4.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\resources\\images\\pages_3-4.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\critters at war\\resources\\images\\pages_1-2.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\resources\\images\\pages_1-2.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\critters at war\\views\\gameview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\views\\gameview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\critters at war\\views\\menuview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\views\\menuview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\critters at war\\viewmodels\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\viewmodels\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\critters at war\\resources\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\resources\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\critters at war\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\critters at war\\views\\ruleview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\views\\ruleview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\critters at war\\views\\settingsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\views\\settingsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\critters at war\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{89F7F04E-5886-429D-8405-199781B463A4}|Critters at War\\Critters at War.csproj|solutionrelative:critters at war\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TheaterCard.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Models\\TheaterCard.cs",
+              "RelativeDocumentMoniker": "Critters at War\\Models\\TheaterCard.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Models\\TheaterCard.cs",
+              "RelativeToolTip": "Critters at War\\Models\\TheaterCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T09:51:38.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pages_3-4.jpg",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Resources\\Images\\Pages_3-4.jpg",
+              "RelativeDocumentMoniker": "Critters at War\\Resources\\Images\\Pages_3-4.jpg",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Resources\\Images\\Pages_3-4.jpg",
+              "RelativeToolTip": "Critters at War\\Resources\\Images\\Pages_3-4.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-05-14T18:41:46.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pages_1-2.jpg",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Resources\\Images\\Pages_1-2.jpg",
+              "RelativeDocumentMoniker": "Critters at War\\Resources\\Images\\Pages_1-2.jpg",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Resources\\Images\\Pages_1-2.jpg",
+              "RelativeToolTip": "Critters at War\\Resources\\Images\\Pages_1-2.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-05-14T18:39:27.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuView.xaml",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Views\\MenuView.xaml",
+              "RelativeDocumentMoniker": "Critters at War\\Views\\MenuView.xaml",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Views\\MenuView.xaml",
+              "RelativeToolTip": "Critters at War\\Views\\MenuView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-14T09:30:57.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SettingsView.xaml",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Views\\SettingsView.xaml",
+              "RelativeDocumentMoniker": "Critters at War\\Views\\SettingsView.xaml",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Views\\SettingsView.xaml",
+              "RelativeToolTip": "Critters at War\\Views\\SettingsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-14T17:41:12.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RuleView.xaml",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Views\\RuleView.xaml",
+              "RelativeDocumentMoniker": "Critters at War\\Views\\RuleView.xaml",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Views\\RuleView.xaml",
+              "RelativeToolTip": "Critters at War\\Views\\RuleView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-14T17:40:26.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameView.xaml",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Views\\GameView.xaml",
+              "RelativeDocumentMoniker": "Critters at War\\Views\\GameView.xaml",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Views\\GameView.xaml",
+              "RelativeToolTip": "Critters at War\\Views\\GameView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-14T09:32:46.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MenuView.xaml.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Views\\MenuView.xaml.cs",
+              "RelativeDocumentMoniker": "Critters at War\\Views\\MenuView.xaml.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Views\\MenuView.xaml.cs",
+              "RelativeToolTip": "Critters at War\\Views\\MenuView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T11:31:56.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NavigationService.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Resources\\NavigationService.cs",
+              "RelativeDocumentMoniker": "Critters at War\\Resources\\NavigationService.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\Resources\\NavigationService.cs",
+              "RelativeToolTip": "Critters at War\\Resources\\NavigationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T08:51:50.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MenuViewModel.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\ViewModels\\MenuViewModel.cs",
+              "RelativeDocumentMoniker": "Critters at War\\ViewModels\\MenuViewModel.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\ViewModels\\MenuViewModel.cs",
+              "RelativeToolTip": "Critters at War\\ViewModels\\MenuViewModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAUwCAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T19:50:53.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Critters at War\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Critters at War\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAB8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T15:19:46.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Critters at War\\MainWindow.xaml",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\1 \u043A\u0443\u0440\u0441\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 \u0440\u043E\u0431\u043E\u0442\u0430\\Critters at War (2)\\Critters at War\\Critters at War\\MainWindow.xaml",
+              "RelativeToolTip": "Critters at War\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-14T12:57:17.355Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
